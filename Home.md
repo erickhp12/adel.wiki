@@ -1,0 +1,1 @@
+ADEL started as an idea to digitalize all the documents related to a dental clinic administration such as employees information, patients and their clinic history, income related data among many others features and as it grew up it became from a desktop aplication to a web page that has centralized everything in one place
